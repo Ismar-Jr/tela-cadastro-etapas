@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 455 80">
+  <defs>
+    <style>
+      .cls-1 {
+        stroke: url(#Gradiente_sem_nome_28-5);
+      }
+
+      .cls-1, .cls-2, .cls-3, .cls-4, .cls-5, .cls-6, .cls-7 {
+        fill: none;
+        stroke-miterlimit: 10;
+      }
+
+      .cls-1, .cls-3, .cls-4, .cls-5, .cls-6 {
+        stroke-width: 2px;
+      }
+
+      .cls-2 {
+        stroke: url(#Gradiente_sem_nome_28-7);
+      }
+
+      .cls-2, .cls-7 {
+        stroke-width: 2.5px;
+      }
+
+      .cls-3 {
+        stroke: url(#Gradiente_sem_nome_28);
+      }
+
+      .cls-4 {
+        stroke: url(#Gradiente_sem_nome_28-2);
+      }
+
+      .cls-5 {
+        stroke: url(#Gradiente_sem_nome_28-3);
+      }
+
+      .cls-6 {
+        stroke: url(#Gradiente_sem_nome_28-4);
+      }
+
+      .cls-7 {
+        stroke: url(#Gradiente_sem_nome_28-6);
+      }
+
+      .cls-8 {
+        fill: #404395;
+      }
+    </style>
+    <linearGradient id="Gradiente_sem_nome_28" data-name="Gradiente sem nome 28" x1="66.89" y1="263.59" x2="64.94" y2="265.54" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ca9e67"/>
+      <stop offset="0.49" stop-color="#7d4e24"/>
+      <stop offset="1" stop-color="#ca9e67"/>
+    </linearGradient>
+    <linearGradient id="Gradiente_sem_nome_28-2" data-name="Gradiente sem nome 28" x1="72.27" y1="249.51" x2="70.29" y2="251.48" href="#Gradiente_sem_nome_28"/>
+    <linearGradient id="Gradiente_sem_nome_28-3" data-name="Gradiente sem nome 28" x1="69.37" y1="256.38" x2="67.04" y2="258.71" href="#Gradiente_sem_nome_28"/>
+    <linearGradient id="Gradiente_sem_nome_28-4" data-name="Gradiente sem nome 28" x1="74.69" y1="242.78" x2="73.22" y2="244.26" href="#Gradiente_sem_nome_28"/>
+    <linearGradient id="Gradiente_sem_nome_28-5" data-name="Gradiente sem nome 28" x1="76.97" y1="235.63" x2="75.35" y2="237.25" href="#Gradiente_sem_nome_28"/>
+    <linearGradient id="Gradiente_sem_nome_28-6" data-name="Gradiente sem nome 28" x1="102.06" y1="223.1" x2="70.57" y2="277.65" href="#Gradiente_sem_nome_28"/>
+    <linearGradient id="Gradiente_sem_nome_28-7" data-name="Gradiente sem nome 28" x1="71.41" y1="223.1" x2="39.92" y2="277.65" href="#Gradiente_sem_nome_28"/>
+  </defs>
+  <g transform="matrix(1, 0, 0, 1, -44.650177, -209.480576)">
+    <g id="Camada_3" data-name="Camada 3" transform="matrix(1, 0, 0, 1, 23, -1)">
+      <g>
+        <line class="cls-3" x1="56.56" y1="255.74" x2="75.27" y2="273.38"/>
+        <line class="cls-4" x1="59.05" y1="238.83" x2="83.51" y2="262.17"/>
+        <line class="cls-5" x1="56.56" y1="246.82" x2="79.84" y2="268.27"/>
+        <line class="cls-6" x1="62.39" y1="231.89" x2="85.52" y2="255.15"/>
+        <line class="cls-1" x1="66.79" y1="227.29" x2="85.52" y2="245.6"/>
+      </g>
+    </g>
+    <g id="Camada_2" data-name="Camada 2" transform="matrix(1, 0, 0, 1, 23, -1)">
+      <circle class="cls-7" cx="86.31" cy="250.37" r="30.23"/>
+      <circle class="cls-2" cx="55.66" cy="250.37" r="30.23"/>
+    </g>
+    <g id="Camada_4" data-name="Camada 4" transform="matrix(1, 0, 0, 1, 23, -1)">
+      <path class="cls-8" d="M136.35,275.18v-51.31s.96-12.31,16.28-12.18,17.1,11.77,17.1,11.77v15.19l-10.4.14.14-11.22s-.9-5.99-6.43-5.88c-4.92.1-5.93,6-5.93,6l.11,46.07s1.17,5.36,5.82,5.36,6.43-5.16,6.43-5.16l-.14-14.23,10.4.27v17.92s-4.1,10.4-15.32,10.4-18.06-6.98-18.06-13.13Z"/>
+      <polygon class="cls-8" points="220.71 287.22 220.86 213.14 237.05 213.06 245.69 268.11 253.19 213.06 269.21 213.06 269.36 287.22 258.53 287.22 258.67 234.54 250.29 287.22 240.57 287.22 231.16 235.22 231.16 287.22 220.71 287.22"/>
+      <path class="cls-8" d="M276.18,265.46l10.67.18s-1.64,11.45,6.02,11.72,6.54-7.38,6.57-8.89c.18-9.03-15.14-14.69-21.34-28.05-4.81-10.37-2.46-27.91,15.05-28.32,17.51-.41,17.65,21.48,17.65,21.48l-11.08.41s1.37-11.22-6.23-11.49-5.94,11.12-5.4,12.59c2.96,8.12,18.44,17.33,21.94,27.82,2.55,7.66-.23,20.02-7.48,23.35-6.12,2.81-15.28,2.19-20.75-1.92s-5.75-9.44-5.61-18.88Z"/>
+      <polygon class="cls-8" points="313.12 213.06 350.47 213.06 350.47 223.05 336.93 223.05 337.75 287.69 326.12 287.69 326.26 223.18 313.12 223.34 313.12 213.06"/>
+      <path class="cls-8" d="M377.43,213.06h-18.06l-11.63,74.02h11.63l.96-13.96,15.46-.14,1.37,14.09h11.77l-11.49-74.02ZM361.56,263.68l6.77-37.49,5.95,37.49h-12.72Z"/>
+      <polygon class="cls-8" points="434.76 287.08 447 287.14 447 263.14 451.17 258.21 461.57 287.08 474.57 287.08 458.02 245.9 474.57 212.92 461.3 212.92 446.02 249 445.85 212.86 434.76 212.92 434.76 287.08"/>
+      <path class="cls-8" d="M212.14,259.39c-.82-4.24-6.98-8.3-6.98-8.3,0,0,7.94.48,7.94-18.81s-12.45-19.23-12.45-19.23h-22.58v74.16h11.49v-30.65s.96,0,6.43-.14c5.2.55,5.33,6.84,5.33,6.84l.55,23.94h11.22s-.14-23.58-.96-27.82ZM201.2,242.75s-.27,3.15-3.83,3.42-7.94,0-7.94,0v-22.85h7.39s4.24,0,4.38,3.28c.14,3.28,0,16.15,0,16.15Z"/>
+      <path class="cls-8" d="M394.35,275.18v-51.31s.96-12.31,16.28-12.18,17.1,11.77,17.1,11.77v15.19l-10.4.14.14-11.22s-.9-5.99-6.43-5.88c-4.92.1-5.93,6-5.93,6l.11,46.07s1.17,5.36,5.82,5.36,6.43-5.16,6.43-5.16l-.14-14.23,10.4.27v17.92s-4.1,10.4-15.32,10.4-18.06-6.98-18.06-13.13Z"/>
+    </g>
+  </g>
+</svg>
