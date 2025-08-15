@@ -58,7 +58,6 @@ a.bdt-link-reset,
 .bdt-divider-icon {
     position: relative;
     height: 20px;
-    background-image: url("../../images/backgrounds/divider-icon.svg");
     background-repeat: no-repeat;
     background-position: 50% 50%
 }
@@ -201,7 +200,6 @@ a.bdt-link-reset,
     width: 30px;
     height: 1.5em;
     margin-bottom: -1.5em;
-    background-image: url("../../images/backgrounds/list-bullet.svg");
     background-repeat: no-repeat;
     background-position: 50% 50%
 }
@@ -787,7 +785,6 @@ select.bdt-form-width-xsmall {
 
 .bdt-input[list]:hover,
 .bdt-input[list]:focus {
-    background-image: url("../../images/backgrounds/form-datalist.svg")
 }
 
 .bdt-input[list]::-webkit-calendar-picker-indicator {
@@ -2590,9 +2587,7 @@ select.bdt-form-width-xsmall {
     display: none
 }
 
-:root {
-    --bdt-leader-fill-content: .
-}
+
 
 .bdt-notification {
     position: fixed;
@@ -4100,7 +4095,6 @@ ul.bdt-nav-sub {
 .bdt-animation-stroke {
     animation-name: bdt-stroke;
     animation-duration: 2s;
-    stroke-dasharray: var(--bdt-animation-stroke)
 }
 
 .bdt-animation-reverse {
@@ -4322,7 +4316,7 @@ ul.bdt-nav-sub {
 
 @keyframes bdt-stroke {
     0% {
-        stroke-dashoffset: var(--bdt-animation-stroke)
+
     }
 
     100% {
